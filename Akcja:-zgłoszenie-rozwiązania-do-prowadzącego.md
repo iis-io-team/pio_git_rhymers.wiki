@@ -1,6 +1,6 @@
-1. Utwórz gałąź o nazwie **review**.
+1. Jeżeli nie istnieje gałąź o nazwie **review** utwórz ją.
 
-2. Przejdź na nową gałąź i usuń z niej wszystkie commity aż do stanu początkowego repozytorium (po zrobieniu forku) za pomocą polecenia _git reset_.
+2. Przejdź na nową gałąź i w razie potrzeby usuń z niej wszystkie commity tak aby uzyskać w repozytorium stan sprzed wykonania ocenianych ćwiczeń (polecenie _git reset_).
 
 3. Prześlij gałąź **review** do repozytorium zdalnego.
 
