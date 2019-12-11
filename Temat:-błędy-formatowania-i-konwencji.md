@@ -1,4 +1,7 @@
-1. Popraw błędy związane z formatowaniem kodu źródłowego Java we wszystkich klasach. Na zaznaczonym fragmencie używaj klawisza tab lub kombinacji shift+tab do regulacji wcięć. Pytanie: Które wiersze w klasie HanoiRhymer były źle sformatowane?
+1. Popraw błędy związane z formatowaniem kodu źródłowego Java we wszystkich klasach. Na zaznaczonym fragmencie używaj klawisza tab lub kombinacji shift+tab do regulacji wcięć. 
+
+_Pytanie_: Które wiersze w klasie HanoiRhymer były źle sformatowane?
+
 2. Sprawdź czy wszystkie błędy formatowania zostały usunięte uruchamiając automatyczne formatowanie (Source → Format lub ctrl+shift+f)
 3. Zweryfikuj działanie kombinacji klawiszy alt + ← oraz alt + →. Komentarz na ten temat zamieść w ostatnio edytowanym pliku  (automatyczna generacja komentarza na zaznaczeniu ctrl+/).
 
